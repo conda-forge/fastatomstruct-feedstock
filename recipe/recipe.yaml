@@ -13,8 +13,8 @@ source:
   sha256: 4ec92df75a823afa23191f7a394e26eb49dcb28a45c27db1b21605b24f85d61d
 
 build:
-  number: 0
-  skip: 
+  number: 1
+  skip:
     - match(python, "<3.9")
     - win
   script:
